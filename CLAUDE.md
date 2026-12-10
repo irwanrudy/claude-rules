@@ -2,7 +2,7 @@
 
 Berlaku untuk setiap repo baru. Saat sesi dimulai di repo yang baru dibuat, aktifkan tiga hal ini sebelum kerja lain:
 
-1. **Superpowers**: aktifkan plugin `superpowers` (dari Anthropic Directory, penulis obra). Pakai skill `using-superpowers` sebagai dasar workflow.
+1. **Superpowers**: install dengan `claude plugin install superpowers@anthropic-plugin-directory` (Anthropic Directory, penulis obra). Pakai skill `using-superpowers` sebagai dasar workflow.
 2. **Ponytail**: aktifkan plugin `ponytail` dari `DietrichGebert/ponytail` (https://github.com/DietrichGebert/ponytail, MIT). Install di Claude Code dengan dua perintah terpisah:
    ```
    /plugin marketplace add DietrichGebert/ponytail
