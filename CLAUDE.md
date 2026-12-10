@@ -3,7 +3,13 @@
 Berlaku untuk setiap repo baru. Saat sesi dimulai di repo yang baru dibuat, aktifkan tiga hal ini sebelum kerja lain:
 
 1. **Superpowers**: aktifkan plugin `superpowers` (dari Anthropic Directory, penulis obra). Pakai skill `using-superpowers` sebagai dasar workflow.
-2. **Ponytail**: aktifkan `ponytail`. _Catatan: belum ditemukan di katalog plugin saat repo ini dibuat. Isi nama sumber dan cara instalnya setelah dikonfirmasi._
+2. **Ponytail**: aktifkan plugin `ponytail` dari `DietrichGebert/ponytail` (https://github.com/DietrichGebert/ponytail, MIT). Install di Claude Code dengan dua perintah terpisah:
+   ```
+   /plugin marketplace add DietrichGebert/ponytail
+   /plugin install ponytail@ponytail
+   ```
+   Kirim sebagai dua prompt terpisah. Setelah install, mulai sesi baru. Level default: `/ponytail full`. Perintah terkait: `/ponytail-review`, `/ponytail-audit`, `/ponytail-debt`, `/ponytail-gain`, `/ponytail-help`.
+   Ponytail memerlukan `node` di PATH untuk hook lifecycle. Tanpa `node`, skill tetap jalan tapi muncul error `node: command not found` setiap hook.
 3. **Caveman**: aktifkan skill `caveman`. Gaya singkat, jawaban dulu, tanpa basa-basi. Tetap aktif sampai user bilang "stop caveman" atau "normal mode".
 
 Jika salah satu tidak tersedia di sesi, laporkan ke user dalam satu baris. Jangan lewati diam-diam.
